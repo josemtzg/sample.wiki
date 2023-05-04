@@ -1,0 +1,1 @@
+This messages display in the bottom of the wiki
